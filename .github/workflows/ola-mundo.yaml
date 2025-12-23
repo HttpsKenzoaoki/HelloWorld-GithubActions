@@ -1,0 +1,14 @@
+name: Olá mundo
+
+on: [push]
+
+jobs: 
+  ola-mundo-jobs:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v2
+
+      - name: Olá mundo step
+        run: echo "Olá, Mundo!"
